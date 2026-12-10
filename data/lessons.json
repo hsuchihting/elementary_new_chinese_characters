@@ -1,0 +1,5294 @@
+[
+  {
+    "grade": "國小二年級下學期",
+    "lesson_number": 1,
+    "lesson_title": "第一課",
+    "characters": [
+      {
+        "id": "L01-W01",
+        "char": "情",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄑ",
+            "ㄧ",
+            "ㄥ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄑㄧㄥˊ"
+          ]
+        },
+        "words": [
+          "心情",
+          "表情",
+          "事情"
+        ],
+        "sentence": "今天能和同學一起玩，我的【心情】很好。",
+        "verified": false
+      },
+      {
+        "id": "L01-W02",
+        "char": "候",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄏ",
+            "ㄡ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄏㄡˋ"
+          ]
+        },
+        "words": [
+          "時候",
+          "問候"
+        ],
+        "sentence": "吃完晚飯的【時候】，我們一起出門散步。",
+        "verified": false
+      },
+      {
+        "id": "L01-W03",
+        "char": "翠",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄘ",
+            "ㄨ",
+            "ㄟ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄘㄨㄟˋ"
+          ]
+        },
+        "words": [
+          "翠綠",
+          "青翠"
+        ],
+        "sentence": "雨後的山坡披上了一片【翠綠】的草地。",
+        "verified": false
+      },
+      {
+        "id": "L01-W04",
+        "char": "溜",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄌ",
+            "ㄧ",
+            "ㄡ"
+          ],
+          "tone": "",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄌㄧㄡ",
+            "ㄌㄧㄡˋ"
+          ]
+        },
+        "words": [
+          "溜滑梯",
+          "溜冰"
+        ],
+        "sentence": "下課時，我和同學輪流玩【溜滑梯】。",
+        "verified": false
+      },
+      {
+        "id": "L01-W05",
+        "char": "滑",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄏ",
+            "ㄨ",
+            "ㄚ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄍㄨˇ",
+            "ㄏㄨㄚˊ"
+          ]
+        },
+        "words": [
+          "滑倒",
+          "滑動"
+        ],
+        "sentence": "雨天地板很濕，走快了容易【滑倒】。",
+        "verified": false
+      },
+      {
+        "id": "L01-W06",
+        "char": "傳",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄔ",
+            "ㄨ",
+            "ㄢ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄓㄨㄢˋ",
+            "ㄔㄨㄢˊ"
+          ]
+        },
+        "words": [
+          "傳球",
+          "傳話"
+        ],
+        "sentence": "體育課上，老師教我們怎麼【傳球】。",
+        "verified": false
+      },
+      {
+        "id": "L01-W07",
+        "char": "深",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄕ",
+            "ㄣ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄕㄣ"
+          ]
+        },
+        "words": [
+          "深夜",
+          "深呼吸"
+        ],
+        "sentence": "【深夜】的街道很安靜，只聽見雨聲。",
+        "verified": false
+      },
+      {
+        "id": "L01-W08",
+        "char": "泳",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄩ",
+            "ㄥ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄩㄥˇ"
+          ]
+        },
+        "words": [
+          "游泳",
+          "泳衣"
+        ],
+        "sentence": "妹妹戴上泳帽，跟著教練練習【游泳】。",
+        "verified": false
+      },
+      {
+        "id": "L01-W09",
+        "char": "淚",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄌ",
+            "ㄟ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄌㄟˋ"
+          ]
+        },
+        "words": [
+          "眼淚",
+          "淚水"
+        ],
+        "sentence": "弟弟跌倒了，【眼淚】一下子流了下來。",
+        "verified": false
+      },
+      {
+        "id": "L01-W10",
+        "char": "火",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄏ",
+            "ㄨ",
+            "ㄛ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄏㄨㄛˇ"
+          ]
+        },
+        "words": [
+          "火車",
+          "火光"
+        ],
+        "sentence": "我們搭【火車】去海邊看奶奶和爺爺。",
+        "verified": false
+      },
+      {
+        "id": "L01-W11",
+        "char": "奔",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄅ",
+            "ㄣ"
+          ],
+          "tone": "",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄅㄣ",
+            "ㄅㄣˋ"
+          ]
+        },
+        "words": [
+          "奔跑",
+          "奔向"
+        ],
+        "sentence": "放學後，小狗在院子裡開心地【奔跑】。",
+        "verified": false
+      },
+      {
+        "id": "L01-W12",
+        "char": "怒",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄋ",
+            "ㄨ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄋㄨˋ"
+          ]
+        },
+        "words": [
+          "憤怒",
+          "發怒"
+        ],
+        "sentence": "妹妹覺得很【憤怒】，決定先深呼吸。",
+        "verified": false
+      },
+      {
+        "id": "L01-W13",
+        "char": "拋",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄆ",
+            "ㄠ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄆㄠ"
+          ]
+        },
+        "words": [
+          "拋球",
+          "拋出"
+        ],
+        "sentence": "我和哥哥在草地上練習【拋球】和接球。",
+        "verified": false
+      },
+      {
+        "id": "L01-W14",
+        "char": "潔",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄐ",
+            "ㄧ",
+            "ㄝ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄐㄧㄝˊ"
+          ]
+        },
+        "words": [
+          "清潔",
+          "整潔"
+        ],
+        "sentence": "我們用抹布【清潔】桌面，再把書本放好。",
+        "verified": false
+      },
+      {
+        "id": "L01-W15",
+        "char": "舞",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄨ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄨˇ"
+          ]
+        },
+        "words": [
+          "跳舞",
+          "舞步"
+        ],
+        "sentence": "妹妹聽見輕快的音樂，就跟著【跳舞】。",
+        "verified": false
+      },
+      {
+        "id": "L01-W16",
+        "char": "各",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄍ",
+            "ㄜ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄍㄜˋ"
+          ]
+        },
+        "words": [
+          "各自",
+          "各地"
+        ],
+        "sentence": "分組之前，同學們先【各自】畫一張圖。",
+        "verified": false
+      },
+      {
+        "id": "L01-W17",
+        "char": "同",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄊ",
+            "ㄨ",
+            "ㄥ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄊㄨㄥˊ",
+            "ㄊㄨㄥˋ"
+          ]
+        },
+        "words": [
+          "同學",
+          "一同"
+        ],
+        "sentence": "我和【同學】在教室後面種了一盆花。",
+        "verified": false
+      },
+      {
+        "id": "L01-W18",
+        "char": "受",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄕ",
+            "ㄡ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄕㄡˋ"
+          ]
+        },
+        "words": [
+          "受傷",
+          "接受"
+        ],
+        "sentence": "踢球的時候要留意腳下，才不會【受傷】。",
+        "verified": false
+      },
+      {
+        "id": "L01-R01",
+        "char": "藏",
+        "type": "read",
+        "zhuyin": {
+          "symbols": [
+            "ㄘ",
+            "ㄤ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄗㄤˋ",
+            "ㄘㄤˊ"
+          ]
+        },
+        "words": [
+          "躲藏",
+          "收藏"
+        ],
+        "sentence": "玩捉迷藏時，弟弟最愛【躲藏】在門後。",
+        "verified": false
+      }
+    ]
+  },
+  {
+    "grade": "國小二年級下學期",
+    "lesson_number": 2,
+    "lesson_title": "第二課",
+    "characters": [
+      {
+        "id": "L02-W01",
+        "char": "敢",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄍ",
+            "ㄢ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄍㄢˇ"
+          ]
+        },
+        "words": [
+          "勇敢",
+          "敢說"
+        ],
+        "sentence": "妹妹【勇敢】地站在大家面前說故事。",
+        "verified": false
+      },
+      {
+        "id": "L02-W02",
+        "char": "超",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄔ",
+            "ㄠ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄔㄠ"
+          ]
+        },
+        "words": [
+          "超過",
+          "超市"
+        ],
+        "sentence": "這棵樹的高度已經【超過】二樓的窗戶。",
+        "verified": false
+      },
+      {
+        "id": "L02-W03",
+        "char": "弟",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄉ",
+            "ㄧ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄉㄧˋ",
+            "ㄊㄧˋ"
+          ]
+        },
+        "words": [
+          "兄弟",
+          "弟兄"
+        ],
+        "sentence": "這兩個【兄弟】一起幫忙把玩具收好。",
+        "verified": false
+      },
+      {
+        "id": "L02-W04",
+        "char": "院",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄩ",
+            "ㄢ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄩㄢˋ"
+          ]
+        },
+        "words": [
+          "院子",
+          "醫院"
+        ],
+        "sentence": "奶奶在【院子】裡種了幾棵番茄和小花。",
+        "verified": false
+      },
+      {
+        "id": "L02-W05",
+        "char": "正",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄓ",
+            "ㄥ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄓㄥ",
+            "ㄓㄥˋ"
+          ]
+        },
+        "words": [
+          "正好",
+          "正面"
+        ],
+        "sentence": "我們走到操場時，太陽【正好】露出臉。",
+        "verified": false
+      },
+      {
+        "id": "L02-W06",
+        "char": "破",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄆ",
+            "ㄛ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄆㄛˋ"
+          ]
+        },
+        "words": [
+          "打破",
+          "破洞"
+        ],
+        "sentence": "我【打破】了花盆，趕快請爸爸來幫忙。",
+        "verified": false
+      },
+      {
+        "id": "L02-W07",
+        "char": "所",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄙ",
+            "ㄨ",
+            "ㄛ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄙㄨㄛˇ"
+          ]
+        },
+        "words": [
+          "所有",
+          "所在"
+        ],
+        "sentence": "我把【所有】的彩色筆排好放進筆盒。",
+        "verified": false
+      },
+      {
+        "id": "L02-W08",
+        "char": "伸",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄕ",
+            "ㄣ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄕㄣ"
+          ]
+        },
+        "words": [
+          "伸手",
+          "伸直"
+        ],
+        "sentence": "同學【伸手】接住快要掉到地上的球。",
+        "verified": false
+      },
+      {
+        "id": "L02-W09",
+        "char": "點",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄉ",
+            "ㄧ",
+            "ㄢ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄉㄧㄢˇ"
+          ]
+        },
+        "words": [
+          "點心",
+          "點頭"
+        ],
+        "sentence": "放學後，媽媽準備了水果當作【點心】。",
+        "verified": false
+      },
+      {
+        "id": "L02-W10",
+        "char": "重",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄓ",
+            "ㄨ",
+            "ㄥ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄓㄨㄥˋ",
+            "ㄔㄨㄥˊ"
+          ]
+        },
+        "words": [
+          "重量",
+          "重要"
+        ],
+        "sentence": "我用秤量一量，比較兩顆蘋果的【重量】。",
+        "verified": false
+      },
+      {
+        "id": "L02-W11",
+        "char": "石",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄕ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄉㄢˋ",
+            "ㄕˊ"
+          ]
+        },
+        "words": [
+          "石頭",
+          "石子"
+        ],
+        "sentence": "溪邊有一顆圓圓的【石頭】，摸起來很光滑。",
+        "verified": false
+      },
+      {
+        "id": "L02-W12",
+        "char": "消",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄒ",
+            "ㄧ",
+            "ㄠ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄒㄧㄠ"
+          ]
+        },
+        "words": [
+          "消失",
+          "消防車"
+        ],
+        "sentence": "白霧慢慢【消失】，遠方的山又看得見了。",
+        "verified": false
+      },
+      {
+        "id": "L02-W13",
+        "char": "失",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄕ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄕ"
+          ]
+        },
+        "words": [
+          "失望",
+          "消失"
+        ],
+        "sentence": "球賽取消了，大家難免覺得有點【失望】。",
+        "verified": false
+      },
+      {
+        "id": "L02-W14",
+        "char": "合",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄏ",
+            "ㄜ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄍㄜˇ",
+            "ㄏㄜˊ"
+          ]
+        },
+        "words": [
+          "合作",
+          "合力"
+        ],
+        "sentence": "我們【合作】把紙箱做成一座小城堡。",
+        "verified": false
+      },
+      {
+        "id": "L02-W15",
+        "char": "掉",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄉ",
+            "ㄧ",
+            "ㄠ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄉㄧㄠˋ"
+          ]
+        },
+        "words": [
+          "掉下",
+          "掉落"
+        ],
+        "sentence": "樹上【掉下】一片葉子，落在我的手心。",
+        "verified": false
+      },
+      {
+        "id": "L02-W16",
+        "char": "乾",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄍ",
+            "ㄢ"
+          ],
+          "tone": "",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄍㄢ",
+            "ㄑㄧㄢˊ"
+          ]
+        },
+        "words": [
+          "乾淨",
+          "晾乾"
+        ],
+        "sentence": "我們把鞋子刷【乾淨】，再放到陽臺上。",
+        "verified": false
+      },
+      {
+        "id": "L02-W17",
+        "char": "淨",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄐ",
+            "ㄧ",
+            "ㄥ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄐㄧㄥˋ"
+          ]
+        },
+        "words": [
+          "乾淨",
+          "潔淨"
+        ],
+        "sentence": "我把桌上的水擦【乾淨】，才開始寫字。",
+        "verified": false
+      },
+      {
+        "id": "L02-W18",
+        "char": "哥",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄍ",
+            "ㄜ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄍㄜ"
+          ]
+        },
+        "words": [
+          "大哥",
+          "哥哥"
+        ],
+        "sentence": "【大哥】帶我去公園看池塘裡的小魚。",
+        "verified": false
+      },
+      {
+        "id": "L02-R01",
+        "char": "盆",
+        "type": "read",
+        "zhuyin": {
+          "symbols": [
+            "ㄆ",
+            "ㄣ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄆㄣˊ"
+          ]
+        },
+        "words": [
+          "花盆",
+          "盆栽"
+        ],
+        "sentence": "爸爸在【花盆】裡種了一棵小小的薄荷。",
+        "verified": false
+      }
+    ]
+  },
+  {
+    "grade": "國小二年級下學期",
+    "lesson_number": 3,
+    "lesson_title": "第三課",
+    "characters": [
+      {
+        "id": "L03-W01",
+        "char": "綿",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄇ",
+            "ㄧ",
+            "ㄢ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄇㄧㄢˊ"
+          ]
+        },
+        "words": [
+          "綿羊",
+          "綿密"
+        ],
+        "sentence": "山坡上的【綿羊】一邊走，一邊低頭吃草。",
+        "verified": false
+      },
+      {
+        "id": "L03-W02",
+        "char": "已",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄧ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄧˇ"
+          ]
+        },
+        "words": [
+          "已經",
+          "早已"
+        ],
+        "sentence": "妹妹【已經】把書包和水壺放在門邊。",
+        "verified": false
+      },
+      {
+        "id": "L03-W03",
+        "char": "經",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄐ",
+            "ㄧ",
+            "ㄥ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄐㄧㄥ"
+          ]
+        },
+        "words": [
+          "經過",
+          "已經"
+        ],
+        "sentence": "上學時，我每天都會【經過】一座小橋。",
+        "verified": false
+      },
+      {
+        "id": "L03-W04",
+        "char": "輸",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄕ",
+            "ㄨ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄕㄨ"
+          ]
+        },
+        "words": [
+          "輸掉",
+          "運輸"
+        ],
+        "sentence": "我們雖然【輸掉】比賽，還是笑著擊掌。",
+        "verified": false
+      },
+      {
+        "id": "L03-W05",
+        "char": "鼓",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄍ",
+            "ㄨ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄍㄨˇ"
+          ]
+        },
+        "words": [
+          "鼓掌",
+          "打鼓"
+        ],
+        "sentence": "表演一結束，大家就熱烈地【鼓掌】。",
+        "verified": false
+      },
+      {
+        "id": "L03-W06",
+        "char": "取",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄑ",
+            "ㄩ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄑㄩˇ"
+          ]
+        },
+        "words": [
+          "取出",
+          "取得"
+        ],
+        "sentence": "我從抽屜裡【取出】白紙，準備畫一棵樹。",
+        "verified": false
+      },
+      {
+        "id": "L03-W07",
+        "char": "越",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄩ",
+            "ㄝ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄩㄝˋ"
+          ]
+        },
+        "words": [
+          "越過",
+          "越來越"
+        ],
+        "sentence": "小狗輕輕一跳，就【越過】了小水溝。",
+        "verified": false
+      },
+      {
+        "id": "L03-W08",
+        "char": "竟",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄐ",
+            "ㄧ",
+            "ㄥ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄐㄧㄥˋ"
+          ]
+        },
+        "words": [
+          "竟然",
+          "究竟"
+        ],
+        "sentence": "種子才種下幾天，【竟然】就長出嫩芽。",
+        "verified": false
+      },
+      {
+        "id": "L03-W09",
+        "char": "飄",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄆ",
+            "ㄧ",
+            "ㄠ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄆㄧㄠ"
+          ]
+        },
+        "words": [
+          "飄落",
+          "飄動"
+        ],
+        "sentence": "幾片花瓣從樹上【飄落】到我的肩膀。",
+        "verified": false
+      },
+      {
+        "id": "L03-W10",
+        "char": "抓",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄓ",
+            "ㄨ",
+            "ㄚ"
+          ],
+          "tone": "",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄓㄠ",
+            "ㄓㄨㄚ",
+            "ㄔㄨㄚˇ"
+          ]
+        },
+        "words": [
+          "抓住",
+          "抓癢"
+        ],
+        "sentence": "妹妹【抓住】我的手，一起走過小橋。",
+        "verified": false
+      },
+      {
+        "id": "L03-W11",
+        "char": "啦",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄌ",
+            "ㄚ"
+          ],
+          "tone": "˙",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "˙ㄌㄚ",
+            "ㄌㄚ"
+          ]
+        },
+        "words": [
+          "快來啦",
+          "好啦"
+        ],
+        "sentence": "我向屋裡的妹妹喊：「【快來啦】，小鳥回來了！」",
+        "verified": false
+      },
+      {
+        "id": "L03-W12",
+        "char": "喊",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄏ",
+            "ㄢ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄏㄢˇ"
+          ]
+        },
+        "words": [
+          "喊叫",
+          "大喊"
+        ],
+        "sentence": "看見小狗跑遠，弟弟急得開始【喊叫】。",
+        "verified": false
+      },
+      {
+        "id": "L03-W13",
+        "char": "踢",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄊ",
+            "ㄧ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄊㄧ"
+          ]
+        },
+        "words": [
+          "踢球",
+          "踢腿"
+        ],
+        "sentence": "星期六早上，我和爸爸去公園【踢球】。",
+        "verified": false
+      },
+      {
+        "id": "L03-W14",
+        "char": "結",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄐ",
+            "ㄧ",
+            "ㄝ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄐㄧㄝ",
+            "ㄐㄧㄝˊ"
+          ]
+        },
+        "words": [
+          "結束",
+          "打結"
+        ],
+        "sentence": "下課鐘響了，今天的美勞課【結束】了。",
+        "verified": false
+      },
+      {
+        "id": "L03-W15",
+        "char": "變",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄅ",
+            "ㄧ",
+            "ㄢ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄅㄧㄢˋ"
+          ]
+        },
+        "words": [
+          "改變",
+          "變化"
+        ],
+        "sentence": "午後下起大雨，我們只好【改變】計畫。",
+        "verified": false
+      },
+      {
+        "id": "L03-W16",
+        "char": "讓",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄖ",
+            "ㄤ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄖㄤˋ"
+          ]
+        },
+        "words": [
+          "讓座",
+          "讓路"
+        ],
+        "sentence": "公車上，姐姐起身【讓座】給一位老奶奶。",
+        "verified": false
+      },
+      {
+        "id": "L03-W17",
+        "char": "終",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄓ",
+            "ㄨ",
+            "ㄥ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄓㄨㄥ"
+          ]
+        },
+        "words": [
+          "終於",
+          "終點"
+        ],
+        "sentence": "找了半天，我【終於】在床下找到積木。",
+        "verified": false
+      },
+      {
+        "id": "L03-W18",
+        "char": "冷",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄌ",
+            "ㄥ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄌㄥˇ"
+          ]
+        },
+        "words": [
+          "寒冷",
+          "冷水"
+        ],
+        "sentence": "在【寒冷】的早晨，我戴上手套去上學。",
+        "verified": false
+      },
+      {
+        "id": "L03-R01",
+        "char": "脾",
+        "type": "read",
+        "zhuyin": {
+          "symbols": [
+            "ㄆ",
+            "ㄧ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄆㄧˊ"
+          ]
+        },
+        "words": [
+          "脾氣",
+          "發脾氣"
+        ],
+        "sentence": "哥哥的【脾氣】很好，總是耐心教我。",
+        "verified": false
+      }
+    ]
+  },
+  {
+    "grade": "國小二年級下學期",
+    "lesson_number": 4,
+    "lesson_title": "第四課",
+    "characters": [
+      {
+        "id": "L04-W01",
+        "char": "珠",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄓ",
+            "ㄨ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄓㄨ"
+          ]
+        },
+        "words": [
+          "水珠",
+          "珍珠"
+        ],
+        "sentence": "早上的葉子掛滿一顆顆透明的【水珠】。",
+        "verified": false
+      },
+      {
+        "id": "L04-W02",
+        "char": "微",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄨ",
+            "ㄟ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄨㄟ",
+            "ㄨㄟˊ"
+          ]
+        },
+        "words": [
+          "微笑",
+          "微風"
+        ],
+        "sentence": "老師帶著【微笑】，歡迎我們走進教室。",
+        "verified": false
+      },
+      {
+        "id": "L04-W03",
+        "char": "醒",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄒ",
+            "ㄧ",
+            "ㄥ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄒㄧㄥ",
+            "ㄒㄧㄥˇ"
+          ]
+        },
+        "words": [
+          "醒來",
+          "清醒"
+        ],
+        "sentence": "弟弟一【醒來】，就跑到窗邊看看天氣。",
+        "verified": false
+      },
+      {
+        "id": "L04-W04",
+        "char": "甲",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄐ",
+            "ㄧ",
+            "ㄚ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄐㄧㄚˇ",
+            "ㄐㄧㄚˋ"
+          ]
+        },
+        "words": [
+          "指甲",
+          "甲蟲"
+        ],
+        "sentence": "弟弟吃飯前先洗手，也把【指甲】刷乾淨。",
+        "verified": false
+      },
+      {
+        "id": "L04-W05",
+        "char": "瓢",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄆ",
+            "ㄧ",
+            "ㄠ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄆㄧㄠˊ"
+          ]
+        },
+        "words": [
+          "水瓢",
+          "瓢蟲"
+        ],
+        "sentence": "奶奶拿起【水瓢】，舀水來澆菜園的菜。",
+        "verified": false
+      },
+      {
+        "id": "L04-W06",
+        "char": "腰",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄧ",
+            "ㄠ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄧㄠ"
+          ]
+        },
+        "words": [
+          "彎腰",
+          "腰帶"
+        ],
+        "sentence": "我【彎腰】撿起葉子，夾在我的畫本裡。",
+        "verified": false
+      },
+      {
+        "id": "L04-W07",
+        "char": "香",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄒ",
+            "ㄧ",
+            "ㄤ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄒㄧㄤ"
+          ]
+        },
+        "words": [
+          "香味",
+          "花香"
+        ],
+        "sentence": "廚房裡飄出【香味】，原來麵包烤好了。",
+        "verified": false
+      },
+      {
+        "id": "L04-W08",
+        "char": "掛",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄍ",
+            "ㄨ",
+            "ㄚ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄍㄨㄚˋ"
+          ]
+        },
+        "words": [
+          "掛上",
+          "掛鐘"
+        ],
+        "sentence": "我們在樹枝上【掛上】自己做的小燈籠。",
+        "verified": false
+      },
+      {
+        "id": "L04-W09",
+        "char": "閃",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄕ",
+            "ㄢ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄕㄢˇ"
+          ]
+        },
+        "words": [
+          "閃亮",
+          "閃電"
+        ],
+        "sentence": "姐姐把【閃亮】的星星貼在卡片上面。",
+        "verified": false
+      },
+      {
+        "id": "L04-W10",
+        "char": "晶",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄐ",
+            "ㄧ",
+            "ㄥ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄐㄧㄥ"
+          ]
+        },
+        "words": [
+          "水晶",
+          "亮晶晶"
+        ],
+        "sentence": "店裡的【水晶】在燈光下發出柔和的光。",
+        "verified": false
+      },
+      {
+        "id": "L04-W11",
+        "char": "串",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄔ",
+            "ㄨ",
+            "ㄢ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄔㄨㄢˋ"
+          ]
+        },
+        "words": [
+          "一串",
+          "串起"
+        ],
+        "sentence": "奶奶拿出【一串】葡萄，分給大家一起吃。",
+        "verified": false
+      },
+      {
+        "id": "L04-W12",
+        "char": "項",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄒ",
+            "ㄧ",
+            "ㄤ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄒㄧㄤˋ"
+          ]
+        },
+        "words": [
+          "項鍊",
+          "一項"
+        ],
+        "sentence": "媽媽戴上我用紙做的【項鍊】，笑得很開心。",
+        "verified": false
+      },
+      {
+        "id": "L04-W13",
+        "char": "鍊",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄌ",
+            "ㄧ",
+            "ㄢ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄌㄧㄢˋ"
+          ]
+        },
+        "words": [
+          "項鍊",
+          "手鍊"
+        ],
+        "sentence": "我把撿來的小貝殼串成一條【項鍊】。",
+        "verified": false
+      },
+      {
+        "id": "L04-W14",
+        "char": "仙",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄒ",
+            "ㄧ",
+            "ㄢ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄒㄧㄢ"
+          ]
+        },
+        "words": [
+          "仙女",
+          "仙人掌"
+        ],
+        "sentence": "故事裡的【仙女】送給女孩一雙新鞋。",
+        "verified": false
+      },
+      {
+        "id": "L04-W15",
+        "char": "禮",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄌ",
+            "ㄧ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄌㄧˇ"
+          ]
+        },
+        "words": [
+          "禮物",
+          "禮貌"
+        ],
+        "sentence": "我把親手做的【禮物】送給過生日的妹妹。",
+        "verified": false
+      },
+      {
+        "id": "L04-W16",
+        "char": "探",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄊ",
+            "ㄢ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄊㄢ",
+            "ㄊㄢˋ"
+          ]
+        },
+        "words": [
+          "探頭",
+          "探望"
+        ],
+        "sentence": "小貓從紙箱【探頭】，看看外面有誰。",
+        "verified": false
+      },
+      {
+        "id": "L04-W17",
+        "char": "幫",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄅ",
+            "ㄤ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄅㄤ"
+          ]
+        },
+        "words": [
+          "幫忙",
+          "幫手"
+        ],
+        "sentence": "姐姐【幫忙】把洗好的衣服一件件掛好。",
+        "verified": false
+      },
+      {
+        "id": "L04-W18",
+        "char": "姐",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄐ",
+            "ㄧ",
+            "ㄝ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄐㄧㄝˇ"
+          ]
+        },
+        "words": [
+          "大姐",
+          "姐妹"
+        ],
+        "sentence": "【大姐】教我們把色紙摺成一艘小船。",
+        "verified": false
+      },
+      {
+        "id": "L04-R01",
+        "char": "懶",
+        "type": "read",
+        "zhuyin": {
+          "symbols": [
+            "ㄌ",
+            "ㄢ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄌㄢˇ"
+          ]
+        },
+        "words": [
+          "偷懶",
+          "懶得"
+        ],
+        "sentence": "大家一起打掃，誰也沒有躲起來【偷懶】。",
+        "verified": false
+      },
+      {
+        "id": "L04-R02",
+        "char": "滾",
+        "type": "read",
+        "zhuyin": {
+          "symbols": [
+            "ㄍ",
+            "ㄨ",
+            "ㄣ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄍㄨㄣˇ"
+          ]
+        },
+        "words": [
+          "滾動",
+          "打滾"
+        ],
+        "sentence": "圓圓的球沿著斜坡【滾動】，越滾越遠。",
+        "verified": false
+      }
+    ]
+  },
+  {
+    "grade": "國小二年級下學期",
+    "lesson_number": 5,
+    "lesson_title": "第五課",
+    "characters": [
+      {
+        "id": "L05-W01",
+        "char": "病",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄅ",
+            "ㄧ",
+            "ㄥ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄅㄧㄥˋ"
+          ]
+        },
+        "words": [
+          "生病",
+          "病人"
+        ],
+        "sentence": "妹妹【生病】在家休息，我畫了一張卡片給她。",
+        "verified": false
+      },
+      {
+        "id": "L05-W02",
+        "char": "睛",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄐ",
+            "ㄧ",
+            "ㄥ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄐㄧㄥ"
+          ]
+        },
+        "words": [
+          "眼睛",
+          "目不轉睛"
+        ],
+        "sentence": "看書一段時間後，我會讓【眼睛】休息一下。",
+        "verified": false
+      },
+      {
+        "id": "L05-W03",
+        "char": "份",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄈ",
+            "ㄣ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄅㄧㄣ",
+            "ㄈㄣˋ"
+          ]
+        },
+        "words": [
+          "一份",
+          "兩份"
+        ],
+        "sentence": "午餐時，老師給每個人【一份】水果。",
+        "verified": false
+      },
+      {
+        "id": "L05-W04",
+        "char": "牽",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄑ",
+            "ㄧ",
+            "ㄢ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄑㄧㄢ"
+          ]
+        },
+        "words": [
+          "牽手",
+          "牽掛"
+        ],
+        "sentence": "我和妹妹【牽手】走過熱鬧的市場。",
+        "verified": false
+      },
+      {
+        "id": "L05-W05",
+        "char": "步",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄅ",
+            "ㄨ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄅㄨˋ"
+          ]
+        },
+        "words": [
+          "散步",
+          "進步"
+        ],
+        "sentence": "吃過晚飯，我們沿著河邊慢慢【散步】。",
+        "verified": false
+      },
+      {
+        "id": "L05-W06",
+        "char": "段",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄉ",
+            "ㄨ",
+            "ㄢ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄉㄨㄢˋ"
+          ]
+        },
+        "words": [
+          "一段",
+          "路段"
+        ],
+        "sentence": "爺爺說了【一段】他小時候的有趣故事。",
+        "verified": false
+      },
+      {
+        "id": "L05-W07",
+        "char": "毛",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄇ",
+            "ㄠ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄇㄠˊ"
+          ]
+        },
+        "words": [
+          "毛衣",
+          "羽毛"
+        ],
+        "sentence": "天氣變冷了，媽媽拿出一件【毛衣】給我。",
+        "verified": false
+      },
+      {
+        "id": "L05-W08",
+        "char": "晃",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄏ",
+            "ㄨ",
+            "ㄤ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄏㄨㄤˇ",
+            "ㄏㄨㄤˋ"
+          ]
+        },
+        "words": [
+          "搖晃",
+          "晃動"
+        ],
+        "sentence": "小狗跑過去，碰得旁邊的椅子【搖晃】。",
+        "verified": false
+      },
+      {
+        "id": "L05-W09",
+        "char": "籃",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄌ",
+            "ㄢ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄌㄢˊ"
+          ]
+        },
+        "words": [
+          "籃球",
+          "菜籃"
+        ],
+        "sentence": "下午，我和同學在操場上練習投【籃球】。",
+        "verified": false
+      },
+      {
+        "id": "L05-W10",
+        "char": "亭",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄊ",
+            "ㄧ",
+            "ㄥ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄊㄧㄥˊ"
+          ]
+        },
+        "words": [
+          "涼亭",
+          "小亭"
+        ],
+        "sentence": "走累了，我們到公園的【涼亭】喝水。",
+        "verified": false
+      },
+      {
+        "id": "L05-W11",
+        "char": "忍",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄖ",
+            "ㄣ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄖㄣˇ"
+          ]
+        },
+        "words": [
+          "忍住",
+          "忍耐"
+        ],
+        "sentence": "聽到好笑的故事，我【忍住】笑繼續聽。",
+        "verified": false
+      },
+      {
+        "id": "L05-W12",
+        "char": "祕",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄇ",
+            "ㄧ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄅㄧˋ",
+            "ㄇㄧˋ"
+          ]
+        },
+        "words": [
+          "祕密",
+          "祕訣"
+        ],
+        "sentence": "妹妹在我耳邊悄悄說了一個小【祕密】。",
+        "verified": false
+      },
+      {
+        "id": "L05-W13",
+        "char": "耳",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄦ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄦˇ"
+          ]
+        },
+        "words": [
+          "耳朵",
+          "耳機"
+        ],
+        "sentence": "兔子的【耳朵】很長，會跟著聲音轉動。",
+        "verified": false
+      },
+      {
+        "id": "L05-W14",
+        "char": "聞",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄨ",
+            "ㄣ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄨㄣˊ",
+            "ㄨㄣˋ"
+          ]
+        },
+        "words": [
+          "新聞",
+          "聞到"
+        ],
+        "sentence": "爸爸看完【新聞】，就和我一起準備早餐。",
+        "verified": false
+      },
+      {
+        "id": "L05-W15",
+        "char": "味",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄨ",
+            "ㄟ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄨㄟˋ"
+          ]
+        },
+        "words": [
+          "香味",
+          "味道"
+        ],
+        "sentence": "剛烤好的地瓜飄出暖暖的【香味】。",
+        "verified": false
+      },
+      {
+        "id": "L05-W16",
+        "char": "浪",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄌ",
+            "ㄤ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄌㄤˊ",
+            "ㄌㄤˋ"
+          ]
+        },
+        "words": [
+          "海浪",
+          "浪花"
+        ],
+        "sentence": "【海浪】一次又一次拍打著岸邊的石頭。",
+        "verified": false
+      },
+      {
+        "id": "L05-W17",
+        "char": "寶",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄅ",
+            "ㄠ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄅㄠˇ"
+          ]
+        },
+        "words": [
+          "寶物",
+          "寶貝"
+        ],
+        "sentence": "弟弟把海邊撿到的小石頭當成【寶物】。",
+        "verified": false
+      },
+      {
+        "id": "L05-W18",
+        "char": "清",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄑ",
+            "ㄧ",
+            "ㄥ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄑㄧㄥ"
+          ]
+        },
+        "words": [
+          "清水",
+          "清早"
+        ],
+        "sentence": "我用【清水】把剛買回來的葡萄洗乾淨。",
+        "verified": false
+      }
+    ]
+  },
+  {
+    "grade": "國小二年級下學期",
+    "lesson_number": 6,
+    "lesson_title": "第六課",
+    "characters": [
+      {
+        "id": "L06-W01",
+        "char": "封",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄈ",
+            "ㄥ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄈㄥ"
+          ]
+        },
+        "words": [
+          "信封",
+          "一封"
+        ],
+        "sentence": "我把寫好的卡片放進藍色的【信封】裡。",
+        "verified": false
+      },
+      {
+        "id": "L06-W02",
+        "char": "信",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄒ",
+            "ㄧ",
+            "ㄣ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄒㄧㄣˋ",
+            "ㄕㄣ"
+          ]
+        },
+        "words": [
+          "寫信",
+          "信箱"
+        ],
+        "sentence": "我想【寫信】給搬到外地的好朋友。",
+        "verified": false
+      },
+      {
+        "id": "L06-W03",
+        "char": "親",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄑ",
+            "ㄧ",
+            "ㄣ"
+          ],
+          "tone": "",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄑㄧㄣ",
+            "ㄑㄧㄥˋ"
+          ]
+        },
+        "words": [
+          "親手",
+          "親切"
+        ],
+        "sentence": "我【親手】做了一張卡片送給奶奶。",
+        "verified": false
+      },
+      {
+        "id": "L06-W04",
+        "char": "貴",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄍ",
+            "ㄨ",
+            "ㄟ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄍㄨㄟˋ"
+          ]
+        },
+        "words": [
+          "貴重",
+          "珍貴"
+        ],
+        "sentence": "爸爸把【貴重】的相機放在櫃子裡。",
+        "verified": false
+      },
+      {
+        "id": "L06-W05",
+        "char": "洋",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄧ",
+            "ㄤ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄧㄤˊ"
+          ]
+        },
+        "words": [
+          "海洋",
+          "洋蔥"
+        ],
+        "sentence": "魚群在藍色的【海洋】裡自在地游動。",
+        "verified": false
+      },
+      {
+        "id": "L06-W06",
+        "char": "蝦",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄒ",
+            "ㄧ",
+            "ㄚ"
+          ],
+          "tone": "",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄏㄚˊ",
+            "ㄒㄧㄚ"
+          ]
+        },
+        "words": [
+          "小蝦",
+          "蝦米"
+        ],
+        "sentence": "我們在清澈的小溪裡看見幾隻【小蝦】。",
+        "verified": false
+      },
+      {
+        "id": "L06-W07",
+        "char": "植",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄓ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄓˊ"
+          ]
+        },
+        "words": [
+          "植物",
+          "種植"
+        ],
+        "sentence": "這盆【植物】靠著窗戶，天天都能晒太陽。",
+        "verified": false
+      },
+      {
+        "id": "L06-W08",
+        "char": "量",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄌ",
+            "ㄧ",
+            "ㄤ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄌㄧㄤˊ",
+            "ㄌㄧㄤˋ"
+          ]
+        },
+        "words": [
+          "量身高",
+          "量體溫"
+        ],
+        "sentence": "健康檢查時，老師請我們排隊【量身高】。",
+        "verified": false
+      },
+      {
+        "id": "L06-W09",
+        "char": "汙",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄨ"
+          ],
+          "tone": "",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄨ",
+            "ㄨˋ",
+            "ㄨㄚ",
+            "ㄩ",
+            "ㄩˊ"
+          ]
+        },
+        "words": [
+          "汙水",
+          "汙染"
+        ],
+        "sentence": "工廠的【汙水】先處理，才能排放出去。",
+        "verified": false
+      },
+      {
+        "id": "L06-W10",
+        "char": "染",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄖ",
+            "ㄢ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄖㄢˇ"
+          ]
+        },
+        "words": [
+          "染色",
+          "汙染"
+        ],
+        "sentence": "我們用植物的汁液替白布【染色】。",
+        "verified": false
+      },
+      {
+        "id": "L06-W11",
+        "char": "使",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄕ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄕˇ",
+            "ㄕˋ"
+          ]
+        },
+        "words": [
+          "使用",
+          "使勁"
+        ],
+        "sentence": "我們【使用】尺量出這張紙的兩條邊。",
+        "verified": false
+      },
+      {
+        "id": "L06-W12",
+        "char": "決",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄐ",
+            "ㄩ",
+            "ㄝ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄐㄩㄝˊ"
+          ]
+        },
+        "words": [
+          "決定",
+          "解決"
+        ],
+        "sentence": "大家一起【決定】星期五要玩什麼遊戲。",
+        "verified": false
+      },
+      {
+        "id": "L06-W13",
+        "char": "具",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄐ",
+            "ㄩ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄐㄩˋ"
+          ]
+        },
+        "words": [
+          "玩具",
+          "文具"
+        ],
+        "sentence": "弟弟把【玩具】收好，再跟我們去吃飯。",
+        "verified": false
+      },
+      {
+        "id": "L06-W14",
+        "char": "資",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄗ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄗ"
+          ]
+        },
+        "words": [
+          "資料",
+          "資源"
+        ],
+        "sentence": "我在圖書館找了一些有關昆蟲的【資料】。",
+        "verified": false
+      },
+      {
+        "id": "L06-W15",
+        "char": "源",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄩ",
+            "ㄢ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄩㄢˊ"
+          ]
+        },
+        "words": [
+          "水源",
+          "資源"
+        ],
+        "sentence": "村民一起保護山上的【水源】，讓溪水保持清澈。",
+        "verified": false
+      },
+      {
+        "id": "L06-W16",
+        "char": "費",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄈ",
+            "ㄟ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄅㄧˋ",
+            "ㄈㄟˋ"
+          ]
+        },
+        "words": [
+          "浪費",
+          "學費"
+        ],
+        "sentence": "我隨手把水龍頭關緊，避免【浪費】水。",
+        "verified": false
+      },
+      {
+        "id": "L06-W17",
+        "char": "康",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄎ",
+            "ㄤ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄎㄤ"
+          ]
+        },
+        "words": [
+          "健康",
+          "康復"
+        ],
+        "sentence": "每天運動，能讓身體更有力、更【健康】。",
+        "verified": false
+      },
+      {
+        "id": "L06-W18",
+        "char": "復",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄈ",
+            "ㄨ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄈㄡˋ",
+            "ㄈㄨˋ"
+          ]
+        },
+        "words": [
+          "恢復",
+          "康復"
+        ],
+        "sentence": "小鳥的翅膀【恢復】了，終於能飛回樹上。",
+        "verified": false
+      },
+      {
+        "id": "L06-R01",
+        "char": "餐",
+        "type": "read",
+        "zhuyin": {
+          "symbols": [
+            "ㄘ",
+            "ㄢ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄘㄢ"
+          ]
+        },
+        "words": [
+          "早餐",
+          "午餐"
+        ],
+        "sentence": "今天的【早餐】有牛奶、水果和一片吐司。",
+        "verified": false
+      }
+    ]
+  },
+  {
+    "grade": "國小二年級下學期",
+    "lesson_number": 7,
+    "lesson_title": "第七課",
+    "characters": [
+      {
+        "id": "L07-W01",
+        "char": "傘",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄙ",
+            "ㄢ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄙㄢˇ"
+          ]
+        },
+        "words": [
+          "雨傘",
+          "撐傘"
+        ],
+        "sentence": "外面下起了大雨，我拿了【雨傘】才出門。",
+        "verified": false
+      },
+      {
+        "id": "L07-W02",
+        "char": "烏",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄨ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄨ"
+          ]
+        },
+        "words": [
+          "烏鴉",
+          "烏雲"
+        ],
+        "sentence": "一隻【烏鴉】飛過屋頂，停在高高的樹上。",
+        "verified": false
+      },
+      {
+        "id": "L07-W03",
+        "char": "暗",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄢ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄢˋ"
+          ]
+        },
+        "words": [
+          "黑暗",
+          "暗處"
+        ],
+        "sentence": "停電時，爸爸用手電筒照亮【黑暗】的走廊。",
+        "verified": false
+      },
+      {
+        "id": "L07-W04",
+        "char": "爺",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄧ",
+            "ㄝ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄧㄝˊ"
+          ]
+        },
+        "words": [
+          "老爺爺",
+          "爺爺"
+        ],
+        "sentence": "公園裡有一位【老爺爺】在樹下練拳。",
+        "verified": false
+      },
+      {
+        "id": "L07-W05",
+        "char": "字",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄗ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄗˋ"
+          ]
+        },
+        "words": [
+          "寫字",
+          "國字"
+        ],
+        "sentence": "我先把筆握好，再慢慢練習【寫字】。",
+        "verified": false
+      },
+      {
+        "id": "L07-W06",
+        "char": "謎",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄇ",
+            "ㄧ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄇㄟˋ",
+            "ㄇㄧˊ",
+            "ㄇㄧˋ"
+          ]
+        },
+        "words": [
+          "猜謎",
+          "謎底"
+        ],
+        "sentence": "中秋節時，大家圍在一起玩【猜謎】。",
+        "verified": false
+      },
+      {
+        "id": "L07-W07",
+        "char": "語",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄩ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄩˇ",
+            "ㄩˋ"
+          ]
+        },
+        "words": [
+          "國語",
+          "語氣"
+        ],
+        "sentence": "上【國語】課時，我們一起朗讀一首童詩。",
+        "verified": false
+      },
+      {
+        "id": "L07-W08",
+        "char": "屋",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄨ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄨ"
+          ]
+        },
+        "words": [
+          "屋頂",
+          "木屋"
+        ],
+        "sentence": "雨滴打在【屋頂】上，發出滴滴答答的聲音。",
+        "verified": false
+      },
+      {
+        "id": "L07-W09",
+        "char": "枴",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄍ",
+            "ㄨ",
+            "ㄞ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄍㄨㄞˇ"
+          ]
+        },
+        "words": [
+          "枴杖",
+          "枴棍"
+        ],
+        "sentence": "爺爺拄著【枴杖】，一步一步走向門口。",
+        "verified": false
+      },
+      {
+        "id": "L07-W10",
+        "char": "杖",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄓ",
+            "ㄤ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄓㄤˋ"
+          ]
+        },
+        "words": [
+          "枴杖",
+          "手杖"
+        ],
+        "sentence": "奶奶把【枴杖】放在門邊，出門時方便拿。",
+        "verified": false
+      },
+      {
+        "id": "L07-W11",
+        "char": "滴",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄉ",
+            "ㄧ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄉㄧ"
+          ]
+        },
+        "words": [
+          "水滴",
+          "滴答"
+        ],
+        "sentence": "一顆【水滴】從葉尖掉進小小的水窪。",
+        "verified": false
+      },
+      {
+        "id": "L07-W12",
+        "char": "答",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄉ",
+            "ㄚ"
+          ],
+          "tone": "",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄉㄚ",
+            "ㄉㄚˊ"
+          ]
+        },
+        "words": [
+          "滴答",
+          "滴滴答答"
+        ],
+        "sentence": "教室裡很安靜，只聽見時鐘【滴答】地響。",
+        "verified": false
+      },
+      {
+        "id": "L07-W13",
+        "char": "叩",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄎ",
+            "ㄡ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄎㄡˋ"
+          ]
+        },
+        "words": [
+          "叩門",
+          "叩謝"
+        ],
+        "sentence": "同學輕輕【叩門】，等老師說請進才進來。",
+        "verified": false
+      },
+      {
+        "id": "L07-W14",
+        "char": "嘻",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄒ",
+            "ㄧ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄒㄧ"
+          ]
+        },
+        "words": [
+          "嘻笑",
+          "嘻嘻哈哈"
+        ],
+        "sentence": "同學的表演很逗趣，大家忍不住【嘻笑】。",
+        "verified": false
+      },
+      {
+        "id": "L07-W15",
+        "char": "哈",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄏ",
+            "ㄚ"
+          ],
+          "tone": "",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄎㄚ",
+            "ㄏㄚ",
+            "ㄏㄚˇ"
+          ]
+        },
+        "words": [
+          "哈哈大笑",
+          "哈欠"
+        ],
+        "sentence": "弟弟聽完笑話，捧著肚子【哈哈大笑】。",
+        "verified": false
+      },
+      {
+        "id": "L07-W16",
+        "char": "落",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄌ",
+            "ㄨ",
+            "ㄛ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄌㄚˋ",
+            "ㄌㄠˋ",
+            "ㄌㄨㄛˋ"
+          ]
+        },
+        "words": [
+          "落葉",
+          "掉落"
+        ],
+        "sentence": "我們把撿來的【落葉】貼在紙上做成畫。",
+        "verified": false
+      },
+      {
+        "id": "L07-W17",
+        "char": "街",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄐ",
+            "ㄧ",
+            "ㄝ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄐㄧㄝ"
+          ]
+        },
+        "words": [
+          "街道",
+          "上街"
+        ],
+        "sentence": "下雨過後，【街道】上的水窪倒映著天空。",
+        "verified": false
+      },
+      {
+        "id": "L07-W18",
+        "char": "案",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄢ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄢˋ"
+          ]
+        },
+        "words": [
+          "答案",
+          "圖案"
+        ],
+        "sentence": "我仔細想了想，才寫下這題的【答案】。",
+        "verified": false
+      },
+      {
+        "id": "L07-R01",
+        "char": "撐",
+        "type": "read",
+        "zhuyin": {
+          "symbols": [
+            "ㄔ",
+            "ㄥ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄔㄥ"
+          ]
+        },
+        "words": [
+          "撐傘",
+          "撐開"
+        ],
+        "sentence": "下雨了，我和妹妹一起【撐傘】回家。",
+        "verified": false
+      }
+    ]
+  },
+  {
+    "grade": "國小二年級下學期",
+    "lesson_number": 8,
+    "lesson_title": "第八課",
+    "characters": [
+      {
+        "id": "L08-W01",
+        "char": "丁",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄉ",
+            "ㄧ",
+            "ㄥ"
+          ],
+          "tone": "",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄉㄧㄥ",
+            "ㄓㄥ"
+          ]
+        },
+        "words": [
+          "肉丁",
+          "菜丁"
+        ],
+        "sentence": "媽媽把雞肉切成【肉丁】，和玉米一起炒。",
+        "verified": false
+      },
+      {
+        "id": "L08-W02",
+        "char": "公",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄍ",
+            "ㄨ",
+            "ㄥ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄍㄨㄥ"
+          ]
+        },
+        "words": [
+          "公園",
+          "公車"
+        ],
+        "sentence": "星期天，我們到【公園】騎腳踏車和玩球。",
+        "verified": false
+      },
+      {
+        "id": "L08-W03",
+        "char": "每",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄇ",
+            "ㄟ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄇㄟˇ"
+          ]
+        },
+        "words": [
+          "每天",
+          "每次"
+        ],
+        "sentence": "我【每天】睡覺前都會讀幾頁故事書。",
+        "verified": false
+      },
+      {
+        "id": "L08-W04",
+        "char": "認",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄖ",
+            "ㄣ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄖㄣˋ"
+          ]
+        },
+        "words": [
+          "認真",
+          "認出"
+        ],
+        "sentence": "妹妹【認真】練習，終於學會綁鞋帶。",
+        "verified": false
+      },
+      {
+        "id": "L08-W05",
+        "char": "比",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄅ",
+            "ㄧ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄅㄧˇ",
+            "ㄅㄧˋ",
+            "ㄆㄧˊ"
+          ]
+        },
+        "words": [
+          "比賽",
+          "比較"
+        ],
+        "sentence": "星期五的跳繩【比賽】，全班都來加油。",
+        "verified": false
+      },
+      {
+        "id": "L08-W06",
+        "char": "客",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄎ",
+            "ㄜ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄎㄜˋ"
+          ]
+        },
+        "words": [
+          "客人",
+          "作客"
+        ],
+        "sentence": "家裡來了【客人】，我端出茶水請他喝。",
+        "verified": false
+      },
+      {
+        "id": "L08-W07",
+        "char": "相",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄒ",
+            "ㄧ",
+            "ㄤ"
+          ],
+          "tone": "",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄒㄧㄤ",
+            "ㄒㄧㄤˋ"
+          ]
+        },
+        "words": [
+          "互相",
+          "相同"
+        ],
+        "sentence": "大家【互相】幫忙，很快就把教室整理好。",
+        "verified": false
+      },
+      {
+        "id": "L08-W08",
+        "char": "興",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄒ",
+            "ㄧ",
+            "ㄥ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄒㄧㄥ",
+            "ㄒㄧㄥˋ"
+          ]
+        },
+        "words": [
+          "高興",
+          "興趣"
+        ],
+        "sentence": "妹妹第一次騎車成功，【高興】得直拍手。",
+        "verified": false
+      },
+      {
+        "id": "L08-W09",
+        "char": "照",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄓ",
+            "ㄠ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄓㄠˋ"
+          ]
+        },
+        "words": [
+          "照顧",
+          "照片"
+        ],
+        "sentence": "我每天【照顧】窗邊的小花，記得替它澆水。",
+        "verified": false
+      },
+      {
+        "id": "L08-W10",
+        "char": "皮",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄆ",
+            "ㄧ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄆㄧˊ"
+          ]
+        },
+        "words": [
+          "果皮",
+          "皮球"
+        ],
+        "sentence": "香蕉的【果皮】剝掉後，要丟進廚餘桶。",
+        "verified": false
+      },
+      {
+        "id": "L08-W11",
+        "char": "摘",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄓ",
+            "ㄞ"
+          ],
+          "tone": "",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄊㄧˋ",
+            "ㄓㄞ"
+          ]
+        },
+        "words": [
+          "摘下",
+          "採摘"
+        ],
+        "sentence": "奶奶從樹上【摘下】幾顆橘子給我們。",
+        "verified": false
+      },
+      {
+        "id": "L08-W12",
+        "char": "立",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄌ",
+            "ㄧ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄌㄧˋ"
+          ]
+        },
+        "words": [
+          "立正",
+          "站立"
+        ],
+        "sentence": "上課鐘響了，大家【立正】向老師問好。",
+        "verified": false
+      },
+      {
+        "id": "L08-W13",
+        "char": "位",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄨ",
+            "ㄟ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄨㄟˋ"
+          ]
+        },
+        "words": [
+          "座位",
+          "位置"
+        ],
+        "sentence": "我找到自己的【座位】，把書包放在椅子旁。",
+        "verified": false
+      },
+      {
+        "id": "L08-W14",
+        "char": "新",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄒ",
+            "ㄧ",
+            "ㄣ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄒㄧㄣ"
+          ]
+        },
+        "words": [
+          "新年",
+          "新鮮"
+        ],
+        "sentence": "【新年】的早上，我們一起向家人拜年。",
+        "verified": false
+      },
+      {
+        "id": "L08-W15",
+        "char": "它",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄊ",
+            "ㄚ"
+          ],
+          "tone": "",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄊㄚ",
+            "ㄊㄨㄛ",
+            "ㄊㄨㄛˊ"
+          ]
+        },
+        "words": [
+          "它們",
+          "它的"
+        ],
+        "sentence": "兩隻小鳥停在電線上，【它們】叫得很大聲。",
+        "verified": false
+      },
+      {
+        "id": "L08-W16",
+        "char": "欣",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄒ",
+            "ㄧ",
+            "ㄣ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄒㄧㄣ"
+          ]
+        },
+        "words": [
+          "欣賞",
+          "欣喜"
+        ],
+        "sentence": "我們坐在草地上，一起【欣賞】美麗的晚霞。",
+        "verified": false
+      },
+      {
+        "id": "L08-W17",
+        "char": "賞",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄕ",
+            "ㄤ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄕㄤˇ"
+          ]
+        },
+        "words": [
+          "欣賞",
+          "賞花"
+        ],
+        "sentence": "我們放慢腳步，【欣賞】路旁盛開的小花。",
+        "verified": false
+      },
+      {
+        "id": "L08-W18",
+        "char": "妙",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄇ",
+            "ㄧ",
+            "ㄠ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄇㄧㄠˋ"
+          ]
+        },
+        "words": [
+          "奇妙",
+          "美妙"
+        ],
+        "sentence": "這個【奇妙】的故事，讓我想了好久。",
+        "verified": false
+      },
+      {
+        "id": "L08-R01",
+        "char": "牌",
+        "type": "read",
+        "zhuyin": {
+          "symbols": [
+            "ㄆ",
+            "ㄞ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄆㄞˊ"
+          ]
+        },
+        "words": [
+          "路牌",
+          "牌子"
+        ],
+        "sentence": "我們望著【路牌】，找到去圖書館的方向。",
+        "verified": false
+      }
+    ]
+  },
+  {
+    "grade": "國小二年級下學期",
+    "lesson_number": 9,
+    "lesson_title": "第九課",
+    "characters": [
+      {
+        "id": "L09-W01",
+        "char": "排",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄆ",
+            "ㄞ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄆㄞˇ",
+            "ㄆㄞˊ"
+          ]
+        },
+        "words": [
+          "排隊",
+          "安排"
+        ],
+        "sentence": "下課後，大家【排隊】到餐車旁領午餐。",
+        "verified": false
+      },
+      {
+        "id": "L09-W02",
+        "char": "介",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄐ",
+            "ㄧ",
+            "ㄝ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄐㄧㄝˋ"
+          ]
+        },
+        "words": [
+          "介紹",
+          "自我介紹"
+        ],
+        "sentence": "老師向我們【介紹】今天來訪的新同學。",
+        "verified": false
+      },
+      {
+        "id": "L09-W03",
+        "char": "紹",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄕ",
+            "ㄠ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄕㄠˋ"
+          ]
+        },
+        "words": [
+          "介紹",
+          "自我介紹"
+        ],
+        "sentence": "妹妹鼓起勇氣，向大家【介紹】她的作品。",
+        "verified": false
+      },
+      {
+        "id": "L09-W04",
+        "char": "其",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄑ",
+            "ㄧ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄐㄧ",
+            "ㄐㄧˋ",
+            "ㄑㄧˊ"
+          ]
+        },
+        "words": [
+          "其中",
+          "其他"
+        ],
+        "sentence": "我有三顆糖果，【其中】一顆是草莓口味。",
+        "verified": false
+      },
+      {
+        "id": "L09-W05",
+        "char": "賣",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄇ",
+            "ㄞ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄇㄞˋ"
+          ]
+        },
+        "words": [
+          "買賣",
+          "賣完"
+        ],
+        "sentence": "市場裡有許多人忙著【買賣】水果和蔬菜。",
+        "verified": false
+      },
+      {
+        "id": "L09-W06",
+        "char": "帽",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄇ",
+            "ㄠ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄇㄠˋ"
+          ]
+        },
+        "words": [
+          "帽子",
+          "草帽"
+        ],
+        "sentence": "太陽很大，我戴上【帽子】才出門玩。",
+        "verified": false
+      },
+      {
+        "id": "L09-W07",
+        "char": "蛋",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄉ",
+            "ㄢ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄉㄢˋ"
+          ]
+        },
+        "words": [
+          "雞蛋",
+          "蛋糕"
+        ],
+        "sentence": "早餐時，我和妹妹各吃了一顆【雞蛋】。",
+        "verified": false
+      },
+      {
+        "id": "L09-W08",
+        "char": "糕",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄍ",
+            "ㄠ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄍㄠ"
+          ]
+        },
+        "words": [
+          "蛋糕",
+          "米糕"
+        ],
+        "sentence": "我們在【蛋糕】上插了八根小小的蠟燭。",
+        "verified": false
+      },
+      {
+        "id": "L09-W09",
+        "char": "扶",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄈ",
+            "ㄨ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄈㄨˊ"
+          ]
+        },
+        "words": [
+          "扶手",
+          "扶起"
+        ],
+        "sentence": "走下樓梯時，我把手放在【扶手】上。",
+        "verified": false
+      },
+      {
+        "id": "L09-W10",
+        "char": "買",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄇ",
+            "ㄞ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄇㄞˇ"
+          ]
+        },
+        "words": [
+          "買菜",
+          "買票"
+        ],
+        "sentence": "我陪媽媽到市場【買菜】，準備今天的晚餐。",
+        "verified": false
+      },
+      {
+        "id": "L09-W11",
+        "char": "休",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄒ",
+            "ㄧ",
+            "ㄡ"
+          ],
+          "tone": "",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄒㄧㄡ",
+            "ㄒㄧㄡˇ",
+            "ㄒㄩˇ"
+          ]
+        },
+        "words": [
+          "休息",
+          "午休"
+        ],
+        "sentence": "跑完一圈操場，我坐在樹下【休息】。",
+        "verified": false
+      },
+      {
+        "id": "L09-W12",
+        "char": "息",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄒ",
+            "ㄧ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄒㄧˊ"
+          ]
+        },
+        "words": [
+          "休息",
+          "消息"
+        ],
+        "sentence": "妹妹寫完功課，靠在椅子上【休息】一下。",
+        "verified": false
+      },
+      {
+        "id": "L09-W13",
+        "char": "拿",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄋ",
+            "ㄚ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄋㄚˊ"
+          ]
+        },
+        "words": [
+          "拿起",
+          "拿出"
+        ],
+        "sentence": "小狗跑過來時，我【拿起】地上的小球。",
+        "verified": false
+      },
+      {
+        "id": "L09-W14",
+        "char": "精",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄐ",
+            "ㄧ",
+            "ㄥ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄐㄧㄥ"
+          ]
+        },
+        "words": [
+          "精神",
+          "精采"
+        ],
+        "sentence": "小狗在草地上跑來跑去，真有【精神】。",
+        "verified": false
+      },
+      {
+        "id": "L09-W15",
+        "char": "采",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄘ",
+            "ㄞ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄘㄞˇ",
+            "ㄘㄞˋ"
+          ]
+        },
+        "words": [
+          "精采",
+          "神采"
+        ],
+        "sentence": "同學演出【精采】的短劇，大家看得很開心。",
+        "verified": false
+      },
+      {
+        "id": "L09-W16",
+        "char": "希",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄒ",
+            "ㄧ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄒㄧ"
+          ]
+        },
+        "words": [
+          "希望",
+          "希望之光"
+        ],
+        "sentence": "我【希望】星期天放晴，可以跟家人去野餐。",
+        "verified": false
+      },
+      {
+        "id": "L09-W17",
+        "char": "望",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄨ",
+            "ㄤ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄨㄤˋ"
+          ]
+        },
+        "words": [
+          "希望",
+          "望見"
+        ],
+        "sentence": "妹妹【希望】把親手畫的圖送給好朋友。",
+        "verified": false
+      },
+      {
+        "id": "L09-W18",
+        "char": "讀",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄉ",
+            "ㄨ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄉㄡˋ",
+            "ㄉㄨˊ"
+          ]
+        },
+        "words": [
+          "閱讀",
+          "讀書"
+        ],
+        "sentence": "我借了一本動物圖鑑，想帶回家【閱讀】。",
+        "verified": false
+      },
+      {
+        "id": "L09-R01",
+        "char": "戴",
+        "type": "read",
+        "zhuyin": {
+          "symbols": [
+            "ㄉ",
+            "ㄞ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄉㄞˋ"
+          ]
+        },
+        "words": [
+          "戴上",
+          "穿戴"
+        ],
+        "sentence": "騎腳踏車之前，我先【戴上】安全帽。",
+        "verified": false
+      },
+      {
+        "id": "L09-R02",
+        "char": "猴",
+        "type": "read",
+        "zhuyin": {
+          "symbols": [
+            "ㄏ",
+            "ㄡ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄏㄡˊ"
+          ]
+        },
+        "words": [
+          "猴子",
+          "小猴"
+        ],
+        "sentence": "一隻【猴子】抓住樹枝，輕快地跳到旁邊。",
+        "verified": false
+      }
+    ]
+  },
+  {
+    "grade": "國小二年級下學期",
+    "lesson_number": 10,
+    "lesson_title": "第十課",
+    "characters": [
+      {
+        "id": "L10-W01",
+        "char": "銀",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄧ",
+            "ㄣ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄧㄣˊ"
+          ]
+        },
+        "words": [
+          "銀色",
+          "銀行"
+        ],
+        "sentence": "月光照在河面上，閃著淡淡的【銀色】光芒。",
+        "verified": false
+      },
+      {
+        "id": "L10-W02",
+        "char": "女",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄋ",
+            "ㄩ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄋㄩˇ",
+            "ㄋㄩˋ",
+            "ㄖㄨˇ"
+          ]
+        },
+        "words": [
+          "女孩",
+          "女兒"
+        ],
+        "sentence": "穿著紅衣服的【女孩】正蹲在地上看螞蟻。",
+        "verified": false
+      },
+      {
+        "id": "L10-W03",
+        "char": "願",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄩ",
+            "ㄢ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄩㄢˋ"
+          ]
+        },
+        "words": [
+          "願望",
+          "願意"
+        ],
+        "sentence": "生日那天，我閉上眼睛許了一個【願望】。",
+        "verified": false
+      },
+      {
+        "id": "L10-W04",
+        "char": "摸",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄇ",
+            "ㄛ"
+          ],
+          "tone": "",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄇㄛ",
+            "ㄇㄛˊ",
+            "ㄇㄠ"
+          ]
+        },
+        "words": [
+          "摸頭",
+          "撫摸"
+        ],
+        "sentence": "我輕輕替小狗【摸頭】，它就安心睡著了。",
+        "verified": false
+      },
+      {
+        "id": "L10-W05",
+        "char": "品",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄆ",
+            "ㄧ",
+            "ㄣ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄆㄧㄣˇ"
+          ]
+        },
+        "words": [
+          "作品",
+          "食品"
+        ],
+        "sentence": "教室後面貼著我們用色紙做的【作品】。",
+        "verified": false
+      },
+      {
+        "id": "L10-W06",
+        "char": "指",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄓ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄓˇ"
+          ]
+        },
+        "words": [
+          "手指",
+          "指尖"
+        ],
+        "sentence": "我用【手指】沿著書本的字慢慢指讀。",
+        "verified": false
+      },
+      {
+        "id": "L10-W07",
+        "char": "桌",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄓ",
+            "ㄨ",
+            "ㄛ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄓㄨㄛ"
+          ]
+        },
+        "words": [
+          "桌子",
+          "書桌"
+        ],
+        "sentence": "大家一起把【桌子】擦乾淨，再開始用餐。",
+        "verified": false
+      },
+      {
+        "id": "L10-W08",
+        "char": "椅",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄧ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄧ",
+            "ㄧˇ"
+          ]
+        },
+        "words": [
+          "椅子",
+          "木椅"
+        ],
+        "sentence": "我搬來一張【椅子】，請奶奶坐下來休息。",
+        "verified": false
+      },
+      {
+        "id": "L10-W09",
+        "char": "食",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄕ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄕˊ",
+            "ㄙˋ",
+            "ㄧˋ"
+          ]
+        },
+        "words": [
+          "食物",
+          "食譜"
+        ],
+        "sentence": "冬天快到了，松鼠忙著把【食物】藏起來。",
+        "verified": false
+      },
+      {
+        "id": "L10-W10",
+        "char": "年",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄋ",
+            "ㄧ",
+            "ㄢ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄋㄧㄢˊ"
+          ]
+        },
+        "words": [
+          "新年",
+          "年級"
+        ],
+        "sentence": "【新年】到了，我和家人一起整理家裡。",
+        "verified": false
+      },
+      {
+        "id": "L10-W11",
+        "char": "幼",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄧ",
+            "ㄡ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄧㄡˋ"
+          ]
+        },
+        "words": [
+          "幼兒",
+          "幼苗"
+        ],
+        "sentence": "鄰居帶著年紀很小的【幼兒】來公園玩。",
+        "verified": false
+      },
+      {
+        "id": "L10-W12",
+        "char": "純",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄔ",
+            "ㄨ",
+            "ㄣ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄓㄨㄣˇ",
+            "ㄔㄨㄣˊ"
+          ]
+        },
+        "words": [
+          "純白",
+          "單純"
+        ],
+        "sentence": "那隻【純白】的小狗在草地上跑來跑去。",
+        "verified": false
+      },
+      {
+        "id": "L10-W13",
+        "char": "慌",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄏ",
+            "ㄨ",
+            "ㄤ"
+          ],
+          "tone": "",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "˙ㄏㄨㄤ",
+            "ㄏㄨㄤ"
+          ]
+        },
+        "words": [
+          "慌張",
+          "慌忙"
+        ],
+        "sentence": "妹妹一時找不到鉛筆盒，神情有些【慌張】。",
+        "verified": false
+      },
+      {
+        "id": "L10-W14",
+        "char": "並",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄅ",
+            "ㄧ",
+            "ㄥ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄅㄤˋ",
+            "ㄅㄧㄥˋ"
+          ]
+        },
+        "words": [
+          "並排",
+          "並肩"
+        ],
+        "sentence": "兩棵小樹【並排】長在教室外面的花圃裡。",
+        "verified": false
+      },
+      {
+        "id": "L10-W15",
+        "char": "切",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄑ",
+            "ㄧ",
+            "ㄝ"
+          ],
+          "tone": "",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄑㄧㄝ",
+            "ㄑㄧㄝˋ"
+          ]
+        },
+        "words": [
+          "切開",
+          "切片"
+        ],
+        "sentence": "爸爸把西瓜【切開】，分給在場的每個人。",
+        "verified": false
+      },
+      {
+        "id": "L10-W16",
+        "char": "狀",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄓ",
+            "ㄨ",
+            "ㄤ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄓㄨㄤˋ"
+          ]
+        },
+        "words": [
+          "形狀",
+          "獎狀"
+        ],
+        "sentence": "我撿到一片【形狀】像小船的咖啡色葉子。",
+        "verified": false
+      },
+      {
+        "id": "L10-W17",
+        "char": "明",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄇ",
+            "ㄧ",
+            "ㄥ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄇㄧㄥˊ"
+          ]
+        },
+        "words": [
+          "明天",
+          "明亮"
+        ],
+        "sentence": "【明天】是校外教學，今晚我要早點睡覺。",
+        "verified": false
+      },
+      {
+        "id": "L10-W18",
+        "char": "而",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄦ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄦˊ"
+          ]
+        },
+        "words": [
+          "而且",
+          "然而"
+        ],
+        "sentence": "這顆橘子很甜，【而且】剝起來也很容易。",
+        "verified": false
+      },
+      {
+        "id": "L10-R01",
+        "char": "術",
+        "type": "read",
+        "zhuyin": {
+          "symbols": [
+            "ㄕ",
+            "ㄨ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄕㄨˋ",
+            "ㄙㄨㄟˋ"
+          ]
+        },
+        "words": [
+          "美術",
+          "魔術"
+        ],
+        "sentence": "今天的【美術】課，我們學習用紙做風車。",
+        "verified": false
+      }
+    ]
+  },
+  {
+    "grade": "國小二年級下學期",
+    "lesson_number": 11,
+    "lesson_title": "第十一課",
+    "characters": [
+      {
+        "id": "L11-W01",
+        "char": "敗",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄅ",
+            "ㄞ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄅㄞˋ"
+          ]
+        },
+        "words": [
+          "失敗",
+          "打敗"
+        ],
+        "sentence": "第一次做紙船【失敗】了，我決定再試一次。",
+        "verified": false
+      },
+      {
+        "id": "L11-W02",
+        "char": "操",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄘ",
+            "ㄠ"
+          ],
+          "tone": "",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄘㄠ",
+            "ㄘㄠˋ"
+          ]
+        },
+        "words": [
+          "操場",
+          "做操"
+        ],
+        "sentence": "下課鐘一響，同學們就跑到【操場】上玩。",
+        "verified": false
+      },
+      {
+        "id": "L11-W03",
+        "char": "旁",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄆ",
+            "ㄤ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄅㄤˋ",
+            "ㄆㄤˊ"
+          ]
+        },
+        "words": [
+          "旁邊",
+          "兩旁"
+        ],
+        "sentence": "我在窗戶【旁邊】種了一盆綠色的植物。",
+        "verified": false
+      },
+      {
+        "id": "L11-W04",
+        "char": "脖",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄅ",
+            "ㄛ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄅㄛˊ"
+          ]
+        },
+        "words": [
+          "脖子",
+          "歪脖子"
+        ],
+        "sentence": "寒風一吹，妹妹把圍巾繞在【脖子】上。",
+        "verified": false
+      },
+      {
+        "id": "L11-W05",
+        "char": "瞇",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄇ",
+            "ㄧ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄇㄧ"
+          ]
+        },
+        "words": [
+          "瞇眼",
+          "瞇起"
+        ],
+        "sentence": "太陽太亮了，我只好【瞇眼】看遠處的山。",
+        "verified": false
+      },
+      {
+        "id": "L11-W06",
+        "char": "密",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄇ",
+            "ㄧ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄇㄧˋ"
+          ]
+        },
+        "words": [
+          "祕密",
+          "茂密"
+        ],
+        "sentence": "我和妹妹約好，要一起守住這個【祕密】。",
+        "verified": false
+      },
+      {
+        "id": "L11-W07",
+        "char": "件",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄐ",
+            "ㄧ",
+            "ㄢ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄐㄧㄢˋ"
+          ]
+        },
+        "words": [
+          "一件",
+          "文件"
+        ],
+        "sentence": "下雨前，媽媽先拿了【一件】雨衣給我。",
+        "verified": false
+      },
+      {
+        "id": "L11-W08",
+        "char": "特",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄊ",
+            "ㄜ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄊㄜˋ"
+          ]
+        },
+        "words": [
+          "特別",
+          "特色"
+        ],
+        "sentence": "今天的雲【特別】多，天空像蓋了一層棉被。",
+        "verified": false
+      },
+      {
+        "id": "L11-W09",
+        "char": "別",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄅ",
+            "ㄧ",
+            "ㄝ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄅㄧㄝˊ"
+          ]
+        },
+        "words": [
+          "告別",
+          "分別"
+        ],
+        "sentence": "放學後，我在校門口和同學揮手【告別】。",
+        "verified": false
+      },
+      {
+        "id": "L11-W10",
+        "char": "唱",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄔ",
+            "ㄤ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄔㄤˋ"
+          ]
+        },
+        "words": [
+          "唱歌",
+          "合唱"
+        ],
+        "sentence": "我們在音樂課輪流【唱歌】，大家都很開心。",
+        "verified": false
+      },
+      {
+        "id": "L11-W11",
+        "char": "歌",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄍ",
+            "ㄜ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄍㄜ"
+          ]
+        },
+        "words": [
+          "唱歌",
+          "歌曲"
+        ],
+        "sentence": "妹妹喜歡一邊洗澡，一邊大聲【唱歌】。",
+        "verified": false
+      },
+      {
+        "id": "L11-W12",
+        "char": "練",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄌ",
+            "ㄧ",
+            "ㄢ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄌㄧㄢˋ"
+          ]
+        },
+        "words": [
+          "練習",
+          "練字"
+        ],
+        "sentence": "每天放學，我都會【練習】跳繩十分鐘。",
+        "verified": false
+      },
+      {
+        "id": "L11-W13",
+        "char": "習",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄒ",
+            "ㄧ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄒㄧˊ"
+          ]
+        },
+        "words": [
+          "練習",
+          "習慣"
+        ],
+        "sentence": "我們在音樂課【練習】拍出不同的節奏。",
+        "verified": false
+      },
+      {
+        "id": "L11-W14",
+        "char": "彈",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄊ",
+            "ㄢ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄉㄢˋ",
+            "ㄊㄢˊ"
+          ]
+        },
+        "words": [
+          "彈琴",
+          "彈吉他"
+        ],
+        "sentence": "姐姐坐在客廳【彈琴】，我在一旁聽。",
+        "verified": false
+      },
+      {
+        "id": "L11-W15",
+        "char": "琴",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄑ",
+            "ㄧ",
+            "ㄣ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄑㄧㄣˊ"
+          ]
+        },
+        "words": [
+          "鋼琴",
+          "口琴"
+        ],
+        "sentence": "我在【鋼琴】上彈出一首簡單的曲子。",
+        "verified": false
+      },
+      {
+        "id": "L11-W16",
+        "char": "講",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄐ",
+            "ㄧ",
+            "ㄤ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄐㄧㄤˇ"
+          ]
+        },
+        "words": [
+          "講話",
+          "講故事"
+        ],
+        "sentence": "同學發表時，大家安靜聽他【講話】。",
+        "verified": false
+      },
+      {
+        "id": "L11-W17",
+        "char": "論",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄌ",
+            "ㄨ",
+            "ㄣ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄌㄨㄣˊ",
+            "ㄌㄨㄣˋ"
+          ]
+        },
+        "words": [
+          "討論",
+          "無論"
+        ],
+        "sentence": "我們一起【討論】要用哪些材料做紙船。",
+        "verified": false
+      },
+      {
+        "id": "L11-W18",
+        "char": "颳",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄍ",
+            "ㄨ",
+            "ㄚ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄍㄨㄚ"
+          ]
+        },
+        "words": [
+          "颳風",
+          "颳大風"
+        ],
+        "sentence": "外面突然【颳風】，門口的落葉飛了起來。",
+        "verified": false
+      },
+      {
+        "id": "L11-R01",
+        "char": "勵",
+        "type": "read",
+        "zhuyin": {
+          "symbols": [
+            "ㄌ",
+            "ㄧ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄌㄧˋ"
+          ]
+        },
+        "words": [
+          "鼓勵",
+          "勉勵"
+        ],
+        "sentence": "老師【鼓勵】我再試一次，我終於跳過去了。",
+        "verified": false
+      }
+    ]
+  },
+  {
+    "grade": "國小二年級下學期",
+    "lesson_number": 12,
+    "lesson_title": "第十二課",
+    "characters": [
+      {
+        "id": "L12-W01",
+        "char": "牆",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄑ",
+            "ㄧ",
+            "ㄤ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄑㄧㄤˊ"
+          ]
+        },
+        "words": [
+          "牆壁",
+          "圍牆"
+        ],
+        "sentence": "我們把畫好的大樹貼在教室的【牆壁】上。",
+        "verified": false
+      },
+      {
+        "id": "L12-W02",
+        "char": "壁",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄅ",
+            "ㄧ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄅㄧˋ"
+          ]
+        },
+        "words": [
+          "石壁",
+          "牆壁"
+        ],
+        "sentence": "雨後，【石壁】上長著一層綠綠的青苔。",
+        "verified": false
+      },
+      {
+        "id": "L12-W03",
+        "char": "窗",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄔ",
+            "ㄨ",
+            "ㄤ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄔㄨㄤ"
+          ]
+        },
+        "words": [
+          "窗戶",
+          "窗邊"
+        ],
+        "sentence": "我打開【窗戶】，讓早上的微風吹進來。",
+        "verified": false
+      },
+      {
+        "id": "L12-W04",
+        "char": "床",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄔ",
+            "ㄨ",
+            "ㄤ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄔㄨㄤˊ"
+          ]
+        },
+        "words": [
+          "起床",
+          "床單"
+        ],
+        "sentence": "今天我很早【起床】，還替家人擺好餐具。",
+        "verified": false
+      },
+      {
+        "id": "L12-W05",
+        "char": "鋪",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄆ",
+            "ㄨ"
+          ],
+          "tone": "",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄆㄨ",
+            "ㄆㄨˋ"
+          ]
+        },
+        "words": [
+          "鋪床",
+          "鋪路"
+        ],
+        "sentence": "每天起床後，我會先【鋪床】再去刷牙。",
+        "verified": false
+      },
+      {
+        "id": "L12-W06",
+        "char": "錯",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄘ",
+            "ㄨ",
+            "ㄛ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄘㄨˋ",
+            "ㄘㄨㄛˋ"
+          ]
+        },
+        "words": [
+          "錯誤",
+          "寫錯"
+        ],
+        "sentence": "我發現算式有【錯誤】，便拿起橡皮擦修改。",
+        "verified": false
+      },
+      {
+        "id": "L12-W07",
+        "char": "輪",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄌ",
+            "ㄨ",
+            "ㄣ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄌㄨㄣˊ"
+          ]
+        },
+        "words": [
+          "車輪",
+          "輪流"
+        ],
+        "sentence": "雨天騎車時，【車輪】經過水窪會濺起水花。",
+        "verified": false
+      },
+      {
+        "id": "L12-W08",
+        "char": "搬",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄅ",
+            "ㄢ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄅㄢ"
+          ]
+        },
+        "words": [
+          "搬家",
+          "搬運"
+        ],
+        "sentence": "隔壁的朋友要【搬家】了，我做了卡片送他。",
+        "verified": false
+      },
+      {
+        "id": "L12-W09",
+        "char": "冰",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄅ",
+            "ㄧ",
+            "ㄥ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄅㄧㄥ"
+          ]
+        },
+        "words": [
+          "冰塊",
+          "冰水"
+        ],
+        "sentence": "我把幾顆【冰塊】放進杯子裡，涼快多了。",
+        "verified": false
+      },
+      {
+        "id": "L12-W10",
+        "char": "且",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄑ",
+            "ㄧ",
+            "ㄝ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄐㄩ",
+            "ㄑㄧㄝˇ"
+          ]
+        },
+        "words": [
+          "而且",
+          "暫且"
+        ],
+        "sentence": "這個紙盒又輕又小，【而且】很容易拿。",
+        "verified": false
+      },
+      {
+        "id": "L12-W11",
+        "char": "交",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄐ",
+            "ㄧ",
+            "ㄠ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄐㄧㄠ"
+          ]
+        },
+        "words": [
+          "交朋友",
+          "交通"
+        ],
+        "sentence": "他喜歡和其他同學一起玩，也喜歡【交朋友】。",
+        "verified": false
+      },
+      {
+        "id": "L12-W12",
+        "char": "往",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄨ",
+            "ㄤ"
+          ],
+          "tone": "ˇ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄨㄤˇ"
+          ]
+        },
+        "words": [
+          "往前",
+          "來往"
+        ],
+        "sentence": "我們順著小路【往前】走，很快就到了河邊。",
+        "verified": false
+      },
+      {
+        "id": "L12-W13",
+        "char": "刻",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄎ",
+            "ㄜ"
+          ],
+          "tone": "ˋ",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄎㄜ",
+            "ㄎㄜˋ"
+          ]
+        },
+        "words": [
+          "立刻",
+          "時刻"
+        ],
+        "sentence": "聽到門鈴響了，小狗【立刻】跑到門口。",
+        "verified": false
+      },
+      {
+        "id": "L12-W14",
+        "char": "顆",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄎ",
+            "ㄜ"
+          ],
+          "tone": "",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄎㄜ",
+            "ㄎㄜˇ"
+          ]
+        },
+        "words": [
+          "一顆",
+          "幾顆"
+        ],
+        "sentence": "花盆裡有【一顆】種子，過幾天就發芽了。",
+        "verified": false
+      },
+      {
+        "id": "L12-W15",
+        "char": "鮮",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄒ",
+            "ㄧ",
+            "ㄢ"
+          ],
+          "tone": "",
+          "is_polyphonic": true,
+          "candidate_readings": [
+            "ㄒㄧㄢ",
+            "ㄒㄧㄢˇ"
+          ]
+        },
+        "words": [
+          "新鮮",
+          "鮮花"
+        ],
+        "sentence": "媽媽買了【新鮮】的草莓，洗好分給大家。",
+        "verified": false
+      },
+      {
+        "id": "L12-W16",
+        "char": "汁",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄓ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄓ"
+          ]
+        },
+        "words": [
+          "果汁",
+          "湯汁"
+        ],
+        "sentence": "媽媽把柳橙切成兩半，榨出一杯【果汁】。",
+        "verified": false
+      },
+      {
+        "id": "L12-W17",
+        "char": "晨",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄔ",
+            "ㄣ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄔㄣˊ"
+          ]
+        },
+        "words": [
+          "早晨",
+          "清晨"
+        ],
+        "sentence": "【早晨】的空氣很涼，我和爸爸一起散步。",
+        "verified": false
+      },
+      {
+        "id": "L12-W18",
+        "char": "由",
+        "type": "write",
+        "zhuyin": {
+          "symbols": [
+            "ㄧ",
+            "ㄡ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄧㄡˊ"
+          ]
+        },
+        "words": [
+          "自由",
+          "理由"
+        ],
+        "sentence": "老師讓我們【自由】選色，畫一片自己的海。",
+        "verified": false
+      },
+      {
+        "id": "L12-R01",
+        "char": "極",
+        "type": "read",
+        "zhuyin": {
+          "symbols": [
+            "ㄐ",
+            "ㄧ"
+          ],
+          "tone": "ˊ",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄐㄧˊ"
+          ]
+        },
+        "words": [
+          "南極",
+          "北極"
+        ],
+        "sentence": "課本說，有些企鵝住在寒冷的【南極】。",
+        "verified": false
+      },
+      {
+        "id": "L12-R02",
+        "char": "磚",
+        "type": "read",
+        "zhuyin": {
+          "symbols": [
+            "ㄓ",
+            "ㄨ",
+            "ㄢ"
+          ],
+          "tone": "",
+          "is_polyphonic": false,
+          "candidate_readings": [
+            "ㄓㄨㄢ"
+          ]
+        },
+        "words": [
+          "磚頭",
+          "磚牆"
+        ],
+        "sentence": "爸爸用幾塊【磚頭】在花圃旁排出小路。",
+        "verified": false
+      }
+    ]
+  }
+]

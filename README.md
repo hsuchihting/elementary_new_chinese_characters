@@ -1,0 +1,1 @@
+# elementary_new_chinese_characters
